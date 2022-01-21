@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\models",
+    "\\public",
+    "\\public\\stylesheets",
+    "\\seeds",
+    "\\views",
+    "\\views\\campgrounds",
+    "\\views\\layouts",
+    "\\views\\partials",
+    "\\views\\users"
+  ],
+  "SelectedNode": "\\public\\js\\showPageMap.js",
+  "PreviewInSolutionExplorer": false
+}
